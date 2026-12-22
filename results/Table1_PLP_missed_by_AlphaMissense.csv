@@ -1,0 +1,19 @@
+protein_variant,cdna,vid,cls,review,am_pathogenicity,am_class,plddt,rsa,comp,motif
+T4P,c.10A>C,3249811,Likely pathogenic,no assertion criteria provided,0.438,Amb,96.19,0.14,intradiscal,"glyc. sequon N2/T4, N15/T17"
+N15S,c.44A>G,13042,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",0.29,LBen,96.62,0.323,intradiscal,"glyc. sequon N2/T4, N15/T17"
+E150K,c.448G>A,13046,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",0.352,Amb,88.0,0.38,cytoplasmic,other
+A166V,c.497C>T,812395,Likely pathogenic,no assertion criteria provided,0.271,LBen,98.5,0.286,TM,other
+G284D,c.851G>A,1687550,Likely pathogenic,"criteria provided, single submitter",0.458,Amb,93.5,0.367,intradiscal,other
+Q344P,c.1031A>C,4964148,Likely pathogenic,"criteria provided, single submitter",0.108,LBen,32.28,0.564,cytoplasmic,CTS VxPx (342-348)
+V345A,c.1034T>C,802008,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",0.181,LBen,38.12,0.548,cytoplasmic,CTS VxPx (342-348)
+V345G,c.1034T>G,3248833,Pathogenic,"criteria provided, single submitter",0.21,LBen,38.12,0.548,cytoplasmic,CTS VxPx (342-348)
+V345M,c.1033G>A,13056,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",0.299,LBen,38.12,0.548,cytoplasmic,CTS VxPx (342-348)
+V345L,c.1033G>T,636081,Pathogenic,"criteria provided, single submitter",0.316,LBen,38.12,0.548,cytoplasmic,CTS VxPx (342-348)
+A346D,c.1037C>A,3248806,Likely pathogenic,no assertion criteria provided,0.432,Amb,32.41,0.632,cytoplasmic,CTS VxPx (342-348)
+A346P,c.1036G>C,4964149,Likely pathogenic,"criteria provided, single submitter",0.171,LBen,32.41,0.632,cytoplasmic,CTS VxPx (342-348)
+P347T,c.1039C>A,1070044,Pathogenic,"criteria provided, single submitter",0.128,LBen,39.06,0.604,cytoplasmic,CTS VxPx (342-348)
+P347A,c.1039C>G,2203439,Pathogenic,"criteria provided, multiple submitters, no conflicts",0.088,LBen,39.06,0.604,cytoplasmic,CTS VxPx (342-348)
+P347Q,c.1040C>A,13053,Pathogenic,"criteria provided, multiple submitters, no conflicts",0.229,LBen,39.06,0.604,cytoplasmic,CTS VxPx (342-348)
+P347R,c.1040C>G,13032,Pathogenic,"criteria provided, single submitter",0.342,Amb,39.06,0.604,cytoplasmic,CTS VxPx (342-348)
+P347S,c.1039C>T,13015,Pathogenic,"criteria provided, multiple submitters, no conflicts",0.145,LBen,39.06,0.604,cytoplasmic,CTS VxPx (342-348)
+P347L,c.1040C>T,13014,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",0.334,LBen,39.06,0.604,cytoplasmic,CTS VxPx (342-348)
